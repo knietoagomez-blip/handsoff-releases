@@ -1,4 +1,4 @@
-# HandsOff for macOS (Morning, Good Afternoon or Good evening Babe(No idea when u see this since my text. Feel like shi rn) Note: LMK if sum go wrong with it.                                                      ❤️❤️❤️❤️Luv u & Miss U❤️❤️❤️❤️ - Nov 29: 5:44 AM))
+# HandsOff for macOS
 
 Download the **universal beta installer** for Apple silicon and Intel Macs:
 
