@@ -17,7 +17,13 @@ This is an unsigned beta, so macOS may show the unidentified developer warning. 
 
 ## Used HandsOff before from Terminal? Move your old data into the app
 
-If you used to start HandsOff from a folder (for example `~/Desktop/autoapply` with `start.command`), the new app won't see that data at first. The app keeps its data in `~/Library/Application Support/HandsOff/data`; the old version kept it in the folder itself. Nothing is lost. These steps copy it over. It takes about five minutes.
+If you used to start HandsOff from a folder (for example `~/Desktop/autoapply` with `start.command`), the new app won't see that data at first. The app keeps its data in `~/Library/Application Support/HandsOff/data`; the old version kept it in the folder itself. Nothing is lost.
+
+**The easy way:** quit the old Terminal version first (close its Terminal window), then open the HandsOff app and use the **Import old HandsOff data** card on the Welcome or Overview screen. It copies the profiles you pick and leaves the old folder untouched. If your old folder isn't found, you can scan another folder from that card.
+
+### If the card doesn't show up or the import doesn't work
+
+Use these manual steps instead. They take about five minutes.
 
 **Open Terminal** (Cmd + Space, type `Terminal`, press Enter) and do every step in that **same window**. Paste each block, press Enter, and wait for it to finish.
 
